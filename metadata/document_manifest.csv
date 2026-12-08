@@ -1,0 +1,12 @@
+document_id,category,document_name,filename,updated_as_on_date,document_status,effective_date,source_url,notes
+RBI001,Interest Rate on Deposits,Interest Rate on Deposits,interest_rate_deposits_2025-11-28.pdf,11/28/2025,Historical,,,Previous version
+RBI002,Interest Rate on Deposits,Interest Rate on Deposits,interest_rate_deposits_2026-06-17.pdf,6/17/2026,Historical,,,Previous version
+RBI003,Interest Rate on Deposits,Interest Rate on Deposits,interest_rate_deposits_2026-08-25.pdf,8/25/2026,Historical,,,Previous version
+RBI004,Interest Rate on Deposits,Interest Rate on Deposits,interest_rate_deposits_2026-10-01.pdf,10/1/2026,Current,,,Latest collected version
+RBI005,KYC,Know Your Customer (KYC),kyc_2025-11-28.pdf,11/28/2025,Historical,,,Previous version
+RBI006,KYC,Know Your Customer (KYC),kyc_2025-12-29.pdf,12/29/2025,Historical,,,Previous version
+RBI007,KYC,Know Your Customer (KYC),kyc_2026-09-18.pdf,9/18/2026,Historical,,,Previous version
+RBI008,KYC,Know Your Customer (KYC),kyc_2026-10-01.pdf,10/1/2026,Historical,,,Previous version
+RBI009,KYC,Know Your Customer (KYC),kyc_2026-11-27.pdf,11/27/2026,Current,,,Latest collected version
+RBI010,Credit Information Reporting,Credit Information Reporting,credit_information_reporting_2025-11-28.pdf,11/28/2025,Historical,,,Previous version
+RBI011,Credit Information Reporting,Credit Information Reporting,credit_information_reporting_2026-07-01.pdf,7/1/2026,Current,,,Latest collected version
